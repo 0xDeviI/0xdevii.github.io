@@ -59,7 +59,7 @@ const ExperienceSec = () => {
                 "Maktabkhooneh": "https://maktabkhooneh.org/teacher/%D8%A2%D8%B1%D9%85%DB%8C%D9%86-%D8%A2%D8%B5%D9%81%DB%8C/"
             }
         },
-    ].reverse();
+    ];
 
     return (
         <section>
