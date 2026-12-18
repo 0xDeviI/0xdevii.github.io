@@ -59,6 +59,17 @@ const ExperienceSec = () => {
                 "Maktabkhooneh": "https://maktabkhooneh.org/teacher/%D8%A2%D8%B1%D9%85%DB%8C%D9%86-%D8%A2%D8%B5%D9%81%DB%8C/"
             }
         },
+        {
+            year: "2026",
+            title: "Senior Backend Developer",
+            company: "Tesmino",
+            type: "Fulltime",
+            description: "I started working at Tesmino as a Senior Backend Developer in August 2026. Since then, I've had the opportunity to contribute to several features and projects, including MCP and APIs for third-party users, scalable data collection for Target Medium, and internal platform capabilities for the Tesmino team, among others. It's been a great journey so far, and I've learned a lot along the way. I'll share more about this experience in a future post. Love you all, Tesmino folks! <3",
+            stillWorking: true,
+            urls: {
+                "Tesmino": "https://tesmino.com"
+            }
+        }
     ];
 
     return (
